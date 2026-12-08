@@ -221,7 +221,9 @@ The canbus is supposed to be terminated on both ends of the bus. This should not
    | 1 | GVRET | gvret | COM8 | 1 | Connected |
 
 4. Select the connected device and configure **Bus Details** (Bus `0`):
-   - **Speed:** `125000` *(adjust to match your target CAN bus baud rate, e.g., `125000`, `250000`, `500000`)*
+   - **Speed:** Set to match your target CAN bus baud rate:
+     - `125000` - MS CAN
+     - `500000` - HS CAN
    - **Listen Only:** Checked *(recommended when passively sniffing traffic to avoid sending ACKs or error frames)*
    - **Enable Bus:** Checked
 5. Click **Save Bus Settings** to start capturing CAN frames.
